@@ -1,0 +1,8 @@
+hermione
+Grayffindor
+ron
+Grayffindor
+harry
+Grayffindor
+draco
+slytherin
